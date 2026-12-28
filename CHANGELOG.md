@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2026-12-28)
+- Shorter: 12 numbered rules, 711 words instead of 1,937. Fewer rules to follow, same goal.
+- Firmer verdicts: the agent picks, never hands the choice back, and says plainly when the user is wrong.
+- Rare cases (health, law, money, distress, pasted secrets, destructive commands) move to `references/rare-cases.md`, opened only when needed.
+- The published benchmarks were run on an earlier version and have not been rerun on 1.1.0.
+
 ## Benchmarks (2026-12-13)
 - Published results are now Claude Opus 5.5, high effort.
 

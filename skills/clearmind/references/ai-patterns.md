@@ -1,6 +1,6 @@
 # AI writing patterns to remove
 
-Sources: Wikipedia, "Signs of AI writing" (WikiProject AI Cleanup advice page) and the patterns collected by the open-source humanizer skills built on it. One pattern alone is minor. Several in a passage mark the text as AI. Fix by writing the plain statement.
+Sources: Wikipedia, "Signs of AI writing" (WikiProject AI Cleanup advice page) and the patterns collected by the open-source humanizer skills built on it. One pattern alone is minor. Several in a passage mark the text as AI. Fix by writing the plain statement. Figures below are examples: use only real ones.
 
 ## English
 

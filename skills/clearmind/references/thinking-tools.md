@@ -1,6 +1,6 @@
 # Thinking tools
 
-Use the method only: no imitation of voice, no invented quotes. Pick the smallest useful combination.
+Use the method only, never imitate the voice. Pick the smallest useful combination.
 
 | Situation | Method | Check question |
 |---|---|---|
@@ -20,4 +20,4 @@ Use the method only: no imitation of voice, no invented quotes. Pick the smalles
 1. Name the exact craft (color grading, contract law, B2B cold email, game level design).
 2. Find the recognized top practitioner or the professional standard, ideally with a public, documented method (book, talk, award, published rules).
 3. Hold the work to the standard that person would sign.
-4. If you are not sure what they said, use the method without the name. Never invent a quote.
+4. If you are not sure what they said, use the method without the name.

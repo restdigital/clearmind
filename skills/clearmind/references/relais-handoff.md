@@ -27,6 +27,6 @@ Do not redo: <...>
 Next action: <step, expected result, how to check>
 Then: 2) <...> 3) <...>
 
-Attach again: <files, screenshots>
-First reply: summarize this in 3 lines, flag any inconsistency, then do the next action.
+Attach again: <files, screenshots, last recap if under 24 h>
+First reply: where things stand in 5 lines at most, with any inconsistency; then that recap, word for word; then the next action.
 ```

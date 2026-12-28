@@ -33,7 +33,7 @@ npx skills add restdigital/clearmind
 
 **26% fewer output tokens** on the same 76 cases with Claude Sonnet 5.5 (622 → 461).
 
-<sub>Over 500 graded answers across the two models. <a href="#-test-results">Setup, figures and limits</a>.</sub>
+<sub>Over 500 graded answers across the two models. Measured on an earlier, longer version of the skill; not rerun on 1.1.0. <a href="#-test-results">Setup, figures and limits</a>.</sub>
 
 </div>
 
@@ -67,7 +67,7 @@ Objectives
 - [x] Brake noise: garage within days; stop driving if warning signs.
 ```
 
-<sub>Real outputs from Claude Sonnet 5.5, one run each, so an illustration rather than a measurement. Full message: <a href="examples/english-message.txt">english-message.txt</a>. A longer pair in French: <a href="examples/french-before-after.md">french-before-after.md</a>.</sub>
+<sub>Real outputs from Claude Sonnet 5.5 with an earlier version, one run each, so an illustration rather than a measurement. Full message: <a href="examples/english-message.txt">english-message.txt</a>. A longer pair in French: <a href="examples/french-before-after.md">french-before-after.md</a>.</sub>
 
 ## ✦ What it changes
 
@@ -78,7 +78,7 @@ Objectives
 | Mention an attachment you never sent | Say so first, not guess the content |
 | Give a date that falls on the wrong day | Flag it |
 | Dictate "pass word" | Read "password" and tell you it did |
-| Ask "good idea, right?" | Give a verdict, one real strength, and what would change it |
+| Ask "good idea, right?" | Give an honest verdict, even against you, its reason and what would change it |
 | Ask for a fix | Say "done" only with proof, otherwise "not checked" |
 
 ## ✦ Who it is for
@@ -88,7 +88,7 @@ Objectives
 | **Dictate** your messages (Wispr Flow, Superwhisper, your phone's mic) | Your last correction kept, misheard words read and shown |
 | **Send five things at once** (freelancers, founders, operators) | Five answers, in your order, and what is still open |
 | **Code with agents** (Claude Code, Codex, Cursor) | "Done" with proof, or "not checked" |
-| **Lose the thread in long replies** (hard to find the point in a wall of text) | Short blocks, literal words, numbered steps, one next action |
+| **Lose the thread in long replies** (hard to find the point in a wall of text) | The answer first, plain words, short sentences, and only the steps nobody else can do |
 
 Skip it if you only ask one-line questions, or if you like a chatty assistant.
 
@@ -96,11 +96,12 @@ Skip it if you only ask one-line questions, or if you like a chatty assistant.
 
 | File | What is in it |
 |:---|:---|
-| [`SKILL.md`](skills/clearmind/SKILL.md) | The instructions your agent follows from reading your message to checking its answer. |
-| [`references/examples.md`](skills/clearmind/references/examples.md) | Side-by-side replies for missed requests, mid-sentence corrections and unsupported claims. |
+| [`SKILL.md`](skills/clearmind/SKILL.md) | 12 rules your agent follows, from reading your message to checking its answer. |
+| [`references/examples.md`](skills/clearmind/references/examples.md) | Weak and strong replies for status questions, repeated failures and pushback, plus dictation fixes. |
 | [`references/thinking-tools.md`](skills/clearmind/references/thinking-tools.md) | Richard Feynman for explaining from basics, Albert Einstein for testing an extreme case, Charlie Munger for asking how a plan could fail, Daniel Kahneman for checking base rates, and Carl Sagan for testing claims. |
 | [`references/sources.md`](skills/clearmind/references/sources.md) | How to find the original source, check its date and show uncertainty when a claim cannot be verified. |
 | [`references/ai-patterns.md`](skills/clearmind/references/ai-patterns.md) | Examples of stock phrases and repetitive patterns, with edits that put useful details first. |
+| [`references/rare-cases.md`](skills/clearmind/references/rare-cases.md) | Health, law, money, distress, pasted secrets, destructive commands, fake reviews. |
 | [`references/relais-handoff.md`](skills/clearmind/references/relais-handoff.md) | How to carry decisions, evidence and unfinished work into a new conversation. |
 
 Your agent opens the reference files only when it needs them.
@@ -109,7 +110,7 @@ Your agent opens the reference files only when it needs them.
 
 ## ✦ Test results
 
-Every case is answered with and without the skill, in isolated sessions. A separate judge scores content only, a script counts words and tokens. Over 500 answers graded in total.
+Every case is answered with and without the skill, in isolated sessions. A separate judge scores content only, a script counts words and tokens. Over 500 answers graded in total. Measured on an earlier, longer version of the skill; not rerun on 1.1.0.
 
 ### Claude Opus 5.5, high effort
 
@@ -193,19 +194,19 @@ flowchart TD
     class A,B,C,D step
 ```
 
-The [thinking reference](skills/clearmind/references/thinking-tools.md) maps each method to a decision. It also covers Carl Rogers for clarifying intent and the Disney strategy for developing ideas.
+The [thinking reference](skills/clearmind/references/thinking-tools.md) maps each method to a decision. It also covers the Disney strategy for developing ideas.
 
 ## ✦ FAQ
 
 **I don't use voice. Is it still useful?** Yes, for any message with several requests.
 
-**Will my answers get shorter?** Yes: 205 words against 312 on Opus 5.5. It never cuts a requested item, a proof or a warning, so a long message still gets a full answer.
+**Will my answers get shorter?** Yes. An earlier version averaged 205 words against 312 on Opus 5.5; 1.1.0 has not been measured. It never cuts a requested item, a proof or a warning, so a long message still gets a full answer.
 
 **Will it just agree with me?** It is written not to. Verdict first, and it holds its position until you bring a new fact.
 
 **Other languages?** It answers in yours, labels included.
 
-**Does it save tokens?** Answers are shorter: 34% fewer words on Opus 5.5, and 26% fewer output tokens on Sonnet 5.5. On Opus 5.5 at high effort, total output tokens (thinking included) were not lower, and loading the skill adds input tokens.
+**Does it save tokens?** On an earlier version, answers were shorter: 34% fewer words on Opus 5.5, and 26% fewer output tokens on Sonnet 5.5. On Opus 5.5 at high effort, total output tokens (thinking included) were not lower, and loading the skill adds input tokens.
 
 ## ✦ Command reference
 

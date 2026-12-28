@@ -84,4 +84,4 @@ Objectifs
 - The reply ends with a checklist: what is done, and what still needs the user.
 - Without the skill the answer is longer, uses emojis and heavy formatting, and has no checklist.
 
-The two full answers are in `bench/results/before-after.json`; the other test runs are in `bench/results/`. Scores are in the main README; these excerpts are illustrations, not proof.
+Test runs are in `bench/results/`. Scores are in the main README; these excerpts are illustrations, not proof.
